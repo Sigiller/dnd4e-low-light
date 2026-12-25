@@ -1,6 +1,6 @@
 # D&D 4e Low-Light Vision
 
-Foundry VTT **14** module for **dnd4e**: 4e low-light vision, correct automatic concealment in poor light, light levels that follow the scene darkness, and creatures that are known but unseen shown as dark smoke you can target. No system files are changed.
+Foundry VTT **14** module for **dnd4e**: 4e low-light vision, correct automatic concealment in poor light, light levels that follow the scene darkness, creatures that are known but unseen shown as dark smoke you can target, and sneaking with Stealth checked against each enemy's passive Perception. No system files are changed.
 
 Repository: https://github.com/Sigiller/dnd4e-low-light
 
@@ -52,6 +52,14 @@ A creature is not sensed when it is hidden by the GM, has the **Hidden** status 
 
 Known limitation: the target's name is still shown in the system's attack roll dialog and chat card.
 
+### Sneaking
+
+Put the **Sneaking** status on a token and the active GM rolls its Stealth (d20 + Stealth). The result is compared with the passive Perception of every enemy (a PC or NPC token of the opposite disposition, not dead) in the scene's started encounter, or in the whole scene when there is none. Meeting the passive Perception is enough: a total equal to it hides the sneaker (Rules Compendium: an observer must beat the check to notice a creature that keeps still).
+
+For each enemy that fails, the sneaker gets a **Hidden from: <enemy>** effect. That enemy cannot detect the sneaker by any sense except tremorsense and true sight, its attacks against the sneaker take total concealment (−5), and the sneaker gains combat advantage (+2) against it. Delete an effect when that enemy finds the sneaker; removing Sneaking removes them all.
+
+The roll card is whispered to the GM and the sneaker's owners. Its owner or the GM can apply the −5 (moved more than 2 squares) or −10 (ran) penalty afterwards, or reroll; each change re-evaluates every enemy. The lists of who noticed the sneaker, with their passive Perception, are shown to the GM only. Cover and concealment are not checked: the table decides when a creature may sneak.
+
 ## Development
 
 - Install the module under `Data/modules/dnd4e-low-light` (or symlink this repo there).
@@ -65,7 +73,7 @@ npm test
 npm run check      # lint + typecheck + test + build
 ```
 
-Logic lives in pure functions under `src/` (`concealment.ts`, `light-level.ts`, `presence.ts`) with tests in `tests/`; the Foundry adapters (`*-hook.ts`, `*-patch.ts`, `*-canvas.ts`, `vision.ts`) only gather canvas state and apply the results.
+Logic lives in pure functions under `src/` (`concealment.ts`, `light-level.ts`, `presence.ts`, `sneak.ts`, `sneak-card.ts`) with tests in `tests/`; the Foundry adapters (`*-hook.ts`, `*-patch.ts`, `*-canvas.ts`, `vision.ts`) only gather canvas state and apply the results.
 
 ## Versioning
 

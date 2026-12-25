@@ -21,6 +21,9 @@ export const PRESENCE_SETTING = "presence";
 /** World setting: range of the presence sense in squares, 0 for unlimited. */
 export const PRESENCE_RANGE_SETTING = "presenceRange";
 
+/** World setting: roll Stealth when a token gets the Sneaking status and hide it from enemies who fail to notice it. */
+export const SNEAK_SETTING = "sneak";
+
 /** Id of the vision mode this module registers in CONFIG.Canvas.visionModes. */
 export const LOW_LIGHT_VISION_MODE = "lowLight";
 

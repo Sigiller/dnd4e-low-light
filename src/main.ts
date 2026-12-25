@@ -1,7 +1,8 @@
 import { evaluateConcealment, registerConcealmentFix } from "./concealment-hook.js";
-import { LOW_LIGHT_VISION_SETTING, MODULE_ID, PRESENCE_SETTING } from "./constants.js";
+import { LOW_LIGHT_VISION_SETTING, MODULE_ID, PRESENCE_SETTING, SNEAK_SETTING } from "./constants.js";
 import { patchLightLevel } from "./light-level-patch.js";
 import { registerPresence } from "./presence-canvas.js";
+import { registerSneak } from "./sneak-canvas.js";
 import { registerSettings } from "./settings.js";
 import type { Token4eLike } from "./types/dnd4e.js";
 import { registerLowLightVision } from "./vision.js";
@@ -17,6 +18,8 @@ Hooks.once("init", () => {
   registerConcealmentFix();
   patchLightLevel();
   if (game.settings?.get(MODULE_ID, PRESENCE_SETTING)) registerPresence();
+  // After presence: sneaking wraps every detection mode, the presence mode included.
+  if (game.settings?.get(MODULE_ID, SNEAK_SETTING)) registerSneak();
 
   const module = game.modules?.get(MODULE_ID) as { api?: unknown } | undefined;
   if (module) {

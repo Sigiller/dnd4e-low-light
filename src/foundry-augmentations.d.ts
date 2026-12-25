@@ -22,6 +22,7 @@ declare module "fvtt-types/configuration" {
     "dnd4e-low-light.darknessDimMax": number;
     "dnd4e-low-light.presence": boolean;
     "dnd4e-low-light.presenceRange": number;
+    "dnd4e-low-light.sneak": boolean;
     "dnd4e.dynamicAutomation": boolean;
   }
 }

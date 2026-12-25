@@ -7,6 +7,7 @@ import {
   MODULE_ID,
   PRESENCE_RANGE_SETTING,
   PRESENCE_SETTING,
+  SNEAK_SETTING,
 } from "./constants.js";
 import { DEFAULT_DARKNESS_BANDS } from "./light-level.js";
 
@@ -70,6 +71,15 @@ export function registerSettings(): void {
     config: true,
     type: Number,
     default: 0,
+    requiresReload: true,
+  });
+  game.settings?.register(MODULE_ID, SNEAK_SETTING, {
+    name: "DND4ELL.Settings.Sneak.Name",
+    hint: "DND4ELL.Settings.Sneak.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true,
     requiresReload: true,
   });
 }
