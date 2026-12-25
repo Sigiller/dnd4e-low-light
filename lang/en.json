@@ -1,0 +1,18 @@
+{
+  "DND4ELL.VisionMode": "Low-Light Vision (4e)",
+  "DND4ELL.Settings.ConcealmentFix.Name": "Correct concealment for low-light and darkvision",
+  "DND4ELL.Settings.ConcealmentFix.Hint": "With the system's automation on, attackers with low-light vision ignore the −2 concealment of targets in dim light, and attackers with darkvision also ignore the −5 total concealment of targets in darkness. The system misses this because it reads the senses from where the data migration removed them.",
+  "DND4ELL.Settings.LowLightVision.Name": "Low-light vision mode",
+  "DND4ELL.Settings.LowLightVision.Hint": "Tokens of creatures with low-light vision see dim light as bright, in full colour, while darkness stays dark. Without it the system gives them the darkvision mode, which greys out the canvas. Needs the senses sync setting of the system. Reloads the world.",
+  "DND4ELL.Settings.LightLevel.Name": "Light level from scene darkness",
+  "DND4ELL.Settings.LightLevel.Hint": "For the system's automatic concealment: with global light on, the scene darkness at the target decides whether it stands in bright light, dim light or darkness (thresholds below), so global light can show the map at night while combat still counts darkness. Light sources raise the level as before, darkness sources cancel global light, and global light outside its own darkness range does not count. Off: the system treats global light as bright everywhere.",
+  "DND4ELL.Settings.DarknessBrightMax.Name": "Bright light up to darkness",
+  "DND4ELL.Settings.DarknessBrightMax.Hint": "With global light on, darkness up to and including this value counts as bright light.",
+  "DND4ELL.Settings.DarknessDimMax.Name": "Darkness from",
+  "DND4ELL.Settings.DarknessDimMax.Hint": "With global light on, darkness above the bright threshold and below this value counts as dim light; this value and above counts as darkness.",
+  "DND4ELL.DetectionMode.Presence": "Presence (4e)",
+  "DND4ELL.Settings.Presence.Name": "Sense unseen creatures",
+  "DND4ELL.Settings.Presence.Hint": "A creature knows where other creatures are even when it cannot see them (darkness, blindness, invisibility), unless they are hidden with Stealth (the Hidden status), hidden by the GM or dead, or it is deafened. Walls that block sound block it. Such tokens show as dark smoke without name, bars or effects and can be targeted; attacks against them still take total concealment. Reloads the world.",
+  "DND4ELL.Settings.PresenceRange.Name": "Sense range (squares)",
+  "DND4ELL.Settings.PresenceRange.Hint": "How far creatures sense unseen creatures, in squares. 0 means no limit. Reloads the world."
+}

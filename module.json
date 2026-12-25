@@ -1,0 +1,44 @@
+{
+  "id": "dnd4e-low-light",
+  "title": "D&D 4e Low-Light Vision",
+  "description": "Adds 4e low-light vision to the dnd4e system: a vision mode that shows dim light as bright, and corrected automatic concealment for attackers with low-light vision or darkvision.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Sigiller",
+      "url": "https://github.com/Sigiller"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.367",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd4e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.9.3"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "dist/main.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ],
+  "url": "https://github.com/Sigiller/dnd4e-low-light"
+}

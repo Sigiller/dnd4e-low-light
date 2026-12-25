@@ -1,0 +1,5 @@
+node_modules/
+dist/
+staging/
+*.log
+.DS_Store
