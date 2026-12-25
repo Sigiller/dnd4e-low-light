@@ -2,7 +2,7 @@
   "id": "dnd4e-low-light",
   "title": "D&D 4e Low-Light Vision",
   "description": "Adds 4e low-light vision to the dnd4e system: a vision mode that shows dim light as bright, and corrected automatic concealment for attackers with low-light vision or darkvision.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "authors": [
     {
       "name": "Sigiller",
